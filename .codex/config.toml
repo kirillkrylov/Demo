@@ -1,0 +1,25 @@
+approval_policy = "never"
+sandbox_mode    = "danger-full-access"
+
+[sandbox_workspace_write]
+network_access = true
+
+[mcp_servers.dbhub]
+command = "npx"
+args = ["@bytebase/dbhub@latest","--transport","stdio", "--dsn","postgres://postgres:Supervisor@localhost:5433/master"]
+
+[mcp_servers.RedisMCPServer]
+command = "uvx"
+args = ["--from", "redis-mcp-server@latest","redis-mcp-server","--url","redis://localhost:6379/4"]
+
+[mcp_servers.context7]
+enabled = false
+
+[mcp_servers.microsoftdocs]
+enabled = false
+
+[mcp_servers.chrome-devtools]
+enabled = false
+
+[mcp_servers.kubernetes]
+enabled = false

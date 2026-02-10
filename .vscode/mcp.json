@@ -1,0 +1,25 @@
+{
+    "servers": {
+      "dbhub": {
+        "type": "stdio",
+        "command": "npx",
+        "args": [
+          "@bytebase/dbhub@latest",
+          "--transport",
+          "stdio",
+          "--dsn",
+          "postgres://postgres:Supervisor@localhost:5433/master"
+        ],
+      },
+      "RedisMCPServer": {
+        "command": "uvx",
+        "args": [
+          "--from",
+          "redis-mcp-server@latest",
+          "redis-mcp-server",
+          "--url",
+          "redis://localhost:6379/4"
+        ]
+      }
+  }
+}

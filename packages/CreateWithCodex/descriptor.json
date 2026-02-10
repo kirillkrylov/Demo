@@ -1,0 +1,12 @@
+{
+  "Descriptor": {
+    "UId": "547d711d-24a2-453c-9df3-0748aa4b0a06",
+    "PackageVersion": "0.1.0",
+    "Name": "CreateWithCodex",
+    "Type": 1,
+    "ProjectPath": "Files/CreateWithCodex.csproj",
+    "ModifiedOnUtc": "/Date(1770533137000)/",
+    "Maintainer": "Customer",
+    "DependsOn": []
+  }
+}

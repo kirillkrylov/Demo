@@ -1,0 +1,20 @@
+{
+  "Name": "CreateWithCodex",
+  "Description": "",
+  "Maintainer": "Customer",
+  "Icon": "",
+  "IconName": "",
+  "Color": "#FFAC07",
+  "Version": "0.1.0",
+  "MarketplaceLink": "",
+  "HelpLink": "",
+  "OrderLink": "",
+  "SupportEmail": "",
+  "Code": "CreateWithCodex",
+  "Packages": [
+    {
+      "UId": "547d711d-24a2-453c-9df3-0748aa4b0a06",
+      "Name": "CreateWithCodex"
+    }
+  ]
+}

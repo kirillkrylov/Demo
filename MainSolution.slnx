@@ -1,0 +1,4 @@
+<Solution>
+    <Project Path="packages\CreateWithCodex\Files\CreateWithCodex.csproj" />
+    <Project Path="tests/CreateWithCodex/CreateWithCodex.Tests.csproj" />
+</Solution>
